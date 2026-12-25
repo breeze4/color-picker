@@ -73,3 +73,5 @@ works at any prefix. Start it in production with:
 ```
 python -m uvicorn main:app --app-dir backend --host 0.0.0.0 --port 8080
 ```
+
+<!-- deploy pipeline check 2026-12-24 -->
